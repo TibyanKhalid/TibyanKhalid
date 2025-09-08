@@ -10,10 +10,10 @@ the modern-day extensions of math’s infinite reach into understanding the univ
 
 - I'm a 3rd year Mathematical Engineering student at
 Yildiz Technical University ✨
-- I had a great passion and admiration for Artificial Intelligence since
-I was a kid in 8th grade :)
-- I've a great passion for leveraging technology to
-solve social challenges 🌍
+- I'm a student at MIT Emerging Talent Computer and
+Data Science Certificate Program ✨
+- I've a great passion for leveraging technology
+to solve social challenges 🌍
 - I'm a finalist in Teknofest 2025 Barrier-Free
 Living Technologies competition 🚀
 
