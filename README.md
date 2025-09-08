@@ -16,7 +16,7 @@ Data Science Certificate Program 👩🏾‍💻
 Living Technologies competition 🚀
 - I won 3rd place in CodeForSudan Hackathon 🥉
 - I've a great passion for leveraging technology
-to solve social challenges 🌍
+to solve social and accessibility challenges 🌍
 
 ## Let's Connect :))
 
