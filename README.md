@@ -15,8 +15,9 @@ Data Science Program alum 👩🏾‍💻
 - I was a finalist in Teknofest 2025 Barrier-Free
 Living Technologies competition 🚀
 - I won 3rd place in CodeForSudan Hackathon 🥉
-- I'm currently a web development intern at MIT Systems Awareness Lab 👩🏾‍💻
-- I'm currently also a Data Science & NLP intern at ACLED 👩🏾‍💻
+- I worked as a web development intern at MIT Systems Awareness Lab 👩🏾‍💻
+- I also worked as a Data Science & NLP intern at ACLED 👩🏾‍💻
+- I'm currently working as a Data Science intern at Vertical52 👩🏾‍💻
 - I've a great passion for leveraging technology
 to solve social and accessibility challenges 🌍
 
