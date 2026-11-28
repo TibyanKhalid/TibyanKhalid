@@ -16,8 +16,8 @@ Data Science Program's alum 👩🏾‍💻
 Living Technologies competition 🚀
 - I won 3rd place in CodeForSudan Hackathon 🥉
 - I worked as a web development intern at MIT Systems Awareness Lab 👩🏾‍💻
-- I also worked as a Data Science & NLP intern at ACLED 👩🏾‍💻
-- I'm currently working as a Data Science & Remote Sensing intern at Vertical52 👩🏾‍💻
+- I worked as a Data Science & NLP intern at ACLED 👩🏾‍💻
+- I worked as a Data Science & Remote Sensing intern at Vertical52 👩🏾‍💻
 - I'm very interested about anything related to Space and Astronomy! 🔭
 
 ## Let's Connect! :))
